@@ -73,6 +73,7 @@ Available in:
 - Russian
 - Spanish
 - Italian
+- Korean
 
 ---
 
