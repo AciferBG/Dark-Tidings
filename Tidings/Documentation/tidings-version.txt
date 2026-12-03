@@ -1,6 +1,9 @@
 DARK TIDINGS
 VERSION HISTORY:
 
+Version 3.3
+- added Korean Claude translation, reviewed by WRT9214, thank you!
+
 Version 3.2
 - added Italian translation by Sauler, thank you!
 
