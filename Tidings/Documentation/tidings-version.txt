@@ -1,6 +1,13 @@
 DARK TIDINGS
 VERSION HISTORY:
 
+Version 3.4
+- Fixed garbled text in the German translation "Deutsch - konform zu Shai Huluds Text-Patch"
+  (german-sh) on BG2:EE/EET. Its base .tra files were saved as UTF-8 and got converted
+  a second time during installation. They are now stored in CP1252 like the other German
+  translation, and the charset for german-sh is now set explicitly in HANDLE_CHARSETS.
+  Thanks to skhoroshavin for the report (#12).
+
 Version 3.3
 - added Korean Claude translation, reviewed by WRT9214, thank you!
 
