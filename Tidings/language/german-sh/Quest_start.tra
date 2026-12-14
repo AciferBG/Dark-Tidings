@@ -1,5 +1,3 @@
-// Caution: This file is in UTF-8 format because it uses several special characters of non-english languages
-
 @0 = ~Da seid Ihr ja wieder! Könnt Ihr jetzt endlich nach Irphong aufbrechen?~
 @1 = ~Ja, es kann losgehen.~
 @2 = ~Ich bin noch nicht gut genug gerüstet. Ich kehre sobald wie möglich zu Euch zurück.~
@@ -11,7 +9,7 @@
 @8 = ~Soweit wäre alles geklärt. Wenn Ihr Euren Auftrag erfüllt habt, kommt wieder in den Seeschatz und holt Euch die Belohnung ab.~
 @9 = ~Dann mal los!~
 @10 = ~Wenn Ihr meint. Doch wartet nicht zu lange! Wenn eine andere Gruppe Abenteurer vor Euch aufbricht, geht Ihr leer aus!~
-@11 = ~Ihr wäret interessiert? Dann hört gut zu. Wie Ihr wisst, besitzt Amn eine starke Handelsflotte, die unserer Stadt Wohlstand und Reichtum beschert. Damit dies so bleibt, müssen wir immer auf der Hut vor unseren Konkurrenten aus Tiefwasser, Baldurs Tor und Calimshan sein. Ganz zu schweigen von den Piraten, die sich vor der Küste der Nelanter-Inseln herumtreiben! In dieser Sache hat die Stadt MICH eingesetzt, in dieser üblen Spelunke nach seetauglichen Abenteurern Ausschau zu halten. Mein Name ist Thalass, ich bin Magier und Beauftragter des Konzils.~
+@11 = ~Ihr wäret interessiert? Dann hört gut zu. Wie Ihr wisst, besitzt Amn eine starke Handelsflotte, die unserer Stadt Wohlstand und Reichtum beschert. Damit dies so bleibt, müssen wir immer auf der Hut vor unseren Konkurrenten Tiefwasser, Baldurs Tor und Calimshan sein. Ganz zu schweigen von den Piraten, die sich vor der Küste der Nelanter-Inseln herumtreiben! In dieser Sache hat die Stadt MICH eingesetzt, in dieser üblen Spelunke nach seetauglichen Abenteurern Ausschau zu halten. Mein Name ist Thalass, ich bin Magier und Beauftragter des Konzils.~
 @12 = ~Dann gehört Ihr also zu den Verhüllten Magiern?~
 @13 = ~Fahrt fort.~
 @14 = ~Eure Frage ist obsolet. Kein Magier, der nicht zu dieser Gruppe gehört, könnte es in Amn zu etwas bringen.~
@@ -21,7 +19,7 @@
 @18 = ~Wie schade. Ihr hättet Euch meinen Auftrag wenigstens einmal anhören können. Soll ich Euch wirklich nicht berichten, worum es geht?~
 @19 = ~Nun gut. Worum geht es bei Eurem Auftrag?~
 @20 = ~Nein, die ganze Sache interessiert mich nicht, tut mir leid.~
-@21 = ~Sagt mir, <RACE>, Habt Ihr schon einmal von dem Leuchtturm auf Irphong gehört?~
+@21 = ~Sagt mir, <RACE>, habt Ihr schon einmal von dem Leuchtturm auf Irphong gehört?~
 @22 = ~Nein, noch nicht.~
 @23 = ~Ja, ich denke schon.~
 @24 = ~Irphong ist eine kleine Insel westlich von Athkatla im Schwertermeer. Vor vielen Jahrhunderten bauten die Menschen darauf einen Leuchtturm, um den Schiffen aus Calimshan die sichere Durchfahrt durch eine Passage, die man Asavirs Kanal nennt, zu ermöglichen.~
@@ -51,7 +49,7 @@
 @48 = ~Damit sind wir handelseinig. Bereitet Euch vor und packt Eure Sachen. Ich sage den Calishiten Bescheid, dass sie das Boot richten sollen. Ihr könnt uns draußen im Hafenviertel am kleinen Leuchtturm bei den Docks treffen, um die Reise zu beginnen.~
 @49 = ~So, da wären wir. Die Überfahrt war ja leicher, als ich dachte.~
 @50 = ~Ihr müsst die Abenteurer sein, die ich zum Leuchtturm bringen soll. Sprecht mit Thalass, er wird Euch alles erklären.~
-@51 = ~Seid gegrüßt. Ich bin Darius, Kapitän der „Fliegenden Wolke“. Kaum ein Seemann kennt die Gewässer vor den Nelanthern so gut wie ich und meine Männer.~
+@51 = ~Seid gegrüßt. Ich bin Darius, Kapitän der Fliegenden Wolke. Kaum ein Seemann kennt die Gewässer vor den Nelanthern so gut wie ich und meine Männer.~
 @52 = ~Es ist alles startklar. Wir rudern jetzt mit dem Beiboot heraus zu meinem Schiff, und wenn die Winde so bleiben und uns Umberlee gnädig ist, werden wir die Insel Irphong in Kürze erreichen.~
 @53 = ~Wir können auch im Dunkel der Nacht in See stechen, werden aber bis zum Tagesanbruch warten müssen, bis wir uns Irphong nähern, um die Riffe besser erkennen zu können. Das soll aber nicht Eure Sorge sein, <CHARNAME>.~
 @54 = ~Nun denn, Matrosen, auf zu unbekannten Ufern!~
@@ -69,7 +67,7 @@
 @66 = ~Also, jetzt übertreibst Du aber, <PRO_GIRLBOY>!~
 @67 = ~Lass uns mit deinem dummen Seemannsgarn in Ruhe, <PRO_GIRLBOY>! Wir wollen hier nur in Ruhe trinken.~
 @68 = ~Hab in meinen besten Tagen ’nen Wasserelementar mit meinen bloßen Händen zum Zerspritzen gebracht, das kannste mir glauben, <GIRLBOY>!~
-@69 = ~Einst hat mir auf hoher See ein Marid einen Wunsch gewährt. Weil ich gesehen hab, dass sie mich mit dem Nachbarn betrügt, hab ich meine Frau zur Hölle gewünscht. Als heimwärts gesegelt war ich nach Hause kam, war meine Hütte abgebrannt, die Frau weg, nur ein Teufel war noch da. Jetzt sitze ich hier und kann nicht mehr heim. (rülps)~
+@69 = ~Einst hat mir auf hoher See ein Marid einen Wunsch gewährt. Weil ich gesehen hab, dass meine Frau mich mit dem Nachbarn betrügt, hab ich sie zur Hölle gewünscht. Als ich nach Hause kam, war meine Hütte abgebrannt, die Frau weg, nur ein Teufel war noch da. Jetzt sitze ich hier und kann nicht mehr heim. (rülps)~
 @70 = ~Und was habt Ihr gefunden? Die Drachenschildkröte oder den Kraken?~
 @71 = ~Nichts dergleichen. Nur ein paar Sirenen, eine Meerhexe und ein paar Trolle.~
 @72 = ~Weder noch. Auf der Insel lag ein Portal in die Schattenebene, welches ich verschlossen habe.~
@@ -96,9 +94,9 @@
 @93 = ~Jetzt übertreibst du aber, du alte Hafenratte.~
 @94 = ~Nein, es ist wahr! Er hats mir selbst erzählt, bevor ihn das Turmishfieber dahinraffte.~
 @95 = ~Habt Ihr noch etwas WIRKLICH Wesentliches zu meiner Reise beizutragen, bevor ich aufbreche?~
-@96 = ~Seetrolle! Hütet Euch vor Seetrollen in diesen Gewässern. Und Seeschlangen!~
+@96 = ~Meerestrolle! Hütet Euch vor Meerestrollen in diesen Gewässern. Und Seeschlangen!~
 @97 = ~Ab und an soll auch ein unnatürlicher Nebel über die Riffe der Insel wabern.~
-@98 = ~Viele der Matrosen, die bei Irphong gekentert sind, sind einfach verschwunden. Weder hat man ihre sterblichen Überreste herumtreiben sehen, noch sind sie als Lacedone gesichtet worden.~
+@98 = ~Viele der Matrosen, die bei Irphong gekentert sind, sind einfach verschwunden. Weder hat man Ihre sterblichen Überreste herumtreiben sehen, noch sind sie als Lacedone gesichtet worden.~
 @99 = ~Ganz so, als wären sie einfach von der Insel verschluckt worden. Vielleicht kommt man an einen anderen Ort, wenn man den Leuchtturm betritt?~
 @100 = ~Jetzt übertreibst du aber wirklich, Bog! Wir bleiben stets schön bei der Wahrheit, ja?~
 @101 = ~Segelt ruhig in Euer Verderben, kleiner <PRO_RACE>, vielleicht nimmt sich Umberlee Eurer Seele an, wenn Ihr auf den Meeresgrund herabgesunken seid …~
